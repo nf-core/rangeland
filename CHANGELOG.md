@@ -26,6 +26,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Fixed`
 
+- [51](https://github.com/nf-core/rangeland/pull/51) Fixing podman profile permission issue
+
 ### `Dependencies`
 
 ### `Deprecated`
